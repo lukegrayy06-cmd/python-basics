@@ -1,0 +1,45 @@
+#elif-used to test multiple conditions
+"""
+if..elif..else
+if condition1:
+    block of code to be executed if condition is true
+elif condition2:
+    block of code to be executed if condition is false
+else:
+    block of code to be executed if all conditions are false
+"""
+#a program that asks for marks then prints the grade
+#80-100-A
+#70-80-B
+#60-70-c
+#50-60-D
+#ELSE FAIL
+marks=int(input("enter your marks"))
+if marks>=80 and marks<=100:
+    print("GRADE A")
+elif marks>=70 and marks<=80:
+    print("GRADE B")
+elif marks>=60 and marks<=70:
+    print("GRADE C")
+elif marks>=50 and marks<=60:
+    print("GRADE D")
+else:
+    print("FAIL")
+#a program that asks user age and prints
+#18-30-YOUNG ADULT
+#30-45-ADULT
+#45-65-MATURE
+#65-100-ELDERLY
+#18-YOUTH
+age=int(input("enter your age"))
+if age>=18 and age<=30:
+    print("YOUNG ADULT")
+elif age>=30 and age<=45:
+    print("ADULT")
+elif age>=45 and age<=60:
+    print("MATURE")
+elif age>=60 and age<=100:
+    print("ELDERLY")
+else:
+    print("YOUTH")
+
